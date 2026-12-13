@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Priyanshi Spa – Romantic Relaxation</title>
+<script>
+
+:root{--bg1:#fff1f3;--bg2:#ffd9e2;--card:rgba(255,255,255,.72);--text:#46202b;--muted:#8a5563;--accent:#c2395b;--gold:#b8892f;--accent-text:#fff;--line:rgba(194,57,91,.25);--glow:rgba(194,57,91,.35);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2a0a18;--bg2:#12040b;--card:rgba(60,18,36,.62);--text:#ffe9ee;--muted:#e0aebb;--accent:#ff5c85;--gold:#f3c969;--accent-text:#2a0a18;--line:rgba(255,120,150,.3);--glow:rgba(255,92,133,.45)}}
+:root[data-theme="dark"]{--bg1:#2a0a18;--bg2:#12040b;--card:rgba(60,18,36,.62);--text:#ffe9ee;--muted:#e0aebb;--accent:#ff5c85;--gold:#f3c969;--accent-text:#2a0a18;--line:rgba(255,120,150,.3);--glow:rgba(255,92,133,.45)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;background:radial-gradient(ellipse at 50% 0%,var(--bg1),var(--bg2) 75%) fixed;overflow-x:hidden}
+#petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+#petals i{position:absolute;top:-40px;font-style:normal;color:var(--accent);opacity:.55;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 20px}
+header{text-align:center;padding:48px 0 36px;perspective:700px}
+.heart{display:inline-block;font-size:5.5rem;line-height:1;color:var(--accent);animation:spin 7s linear infinite;transform-style:preserve-3d;
+text-shadow:1px 1px 0 #a82a49,2px 2px 0 #a82a49,3px 3px 0 #9a2441,4px 4px 0 #8c203a,5px 5px 0 #7e1c33,0 0 40px var(--glow)}
+@keyframes spin{from{transform:rotateY(0)}to{transform:rotateY(360deg)}}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:var(--gold);font-weight:700;margin-top:14px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:2.8rem;margin:8px 0;line-height:1.1;color:var(--text);text-shadow:0 2px 0 var(--line),0 0 30px var(--glow)}
+.sub{color:var(--muted);max-width:480px;margin:0 auto 26px}
+.btn{display:inline-block;background:linear-gradient(145deg,var(--accent),#ff8fab);color:var(--accent-text);padding:15px 34px;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 6px 0 rgba(0,0,0,.25),0 14px 30px var(--glow);transition:transform .12s,box-shadow .12s}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 rgba(0,0,0,.25),0 4px 10px var(--glow)}
+section{padding:26px 0}
+h2{font-family:Georgia,serif;font-size:1.6rem;margin:0 0 18px;text-align:center;color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;perspective:900px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+box-shadow:0 10px 30px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.25);transform-style:preserve-3d;transition:transform .15s ease-out;will-change:transform}
+.card h3{margin:0 0 6px;font-size:1.08rem;transform:translateZ(24px)}
+.card p{margin:0;color:var(--muted);font-size:.92rem;transform:translateZ(12px)}
+.price{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px dashed var(--line);font-size:1.08rem}
+.price b{color:var(--gold)}
+.note{color:var(--muted);font-size:.85rem;text-align:center;margin-top:14px}
+.center{text-align:center}
+footer{text-align:center;padding:30px 0 50px;color:var(--muted);font-size:.8rem}
+.rev{border-top:5px solid var(--c)}
+.rev .av{width:44px;height:44px;border-radius:50%;background:var(--c);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:10px;transform:translateZ(30px);box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.rev .st{color:var(--c);letter-spacing:2px;margin-bottom:6px}
+.rev .who{margin-top:10px;font-weight:700;font-size:.9rem;color:var(--c)}
+@media (prefers-reduced-motion:reduce){.heart,#petals i{animation:none}}
+</style>
+</head>
+<body>
+<div id="petals"></div>
+<div class="wrap">
+<header>
+<div class="heart">♥</div>
+<div class="eyebrow">♡ Candlelight · Rose · Calm ♡</div>
+<h1>Priyanshi Spa</h1>
+<p class="sub">Soft lights, rose aroma aur soothing music. Apne aap ko ya apne partner ko ek romantic, peaceful aur relaxing break do.</p>
+<a class="btn" href="https://t.me/Priyanshionly">Contact Now</a>
+</header>
+
+<section>
+<h2>✿ Our Massages</h2>
+<div class="grid">
+<div class="card tilt"><h3>Swedish Massage</h3><p>Gentle, flowing strokes for deep relaxation.</p></div>
+<div class="card tilt"><h3>Deep Tissue</h3><p>Firm pressure to relieve muscle knots and stiffness.</p></div>
+<div class="card tilt"><h3>Aromatherapy</h3><p>Rose and lavender oils to calm mind and body.</p></div>
+<div class="card tilt"><h3>Head &amp; Foot</h3><p>Quick stress relief for tired heads and feet.</p></div>
+</div>
+</section>
+
+<section>
+<h2>♡ Couples Retreat</h2>
+<div class="card tilt center">
+<h3>Relax Together</h3>
+<p>Partner ke saath candlelit, calm room me side-by-side massage. Soft music, rose aroma aur warm oils ke saath ek yaadgaar date.</p>
+<p style="margin-top:10px">Couples packages ke liye Contact Now dabao.</p>
+</div>
+</section>
+
+<section>
+<h2>Session Pricing</h2>
+<div class="card tilt">
+<div class="price"><span>1 Hour</span><b>₹1,999</b></div>
+<div class="price"><span>2 Hours</span><b>₹2,999</b></div>
+<div class="price" style="border:none"><span>3 Hours</span><b>₹3,599</b></div>
+</div>
+<p class="note">Advance booking amount: ₹199 (final bill me adjust hoga).</p>
+</section>
+
+<section>
+<h2>Why Choose Us</h2>
+<div class="grid">
+<div class="card tilt"><h3>Hygienic</h3><p>Clean rooms, fresh linen, sanitised equipment.</p></div>
+<div class="card tilt"><h3>Trained Therapists</h3><p>Experienced professionals for every session.</p></div>
+<div class="card tilt"><h3>Romantic Ambience</h3><p>Dim lights, soft music aur rose aroma ka mahaul.</p></div>
+</div>
+</section>
+
+<section>
+<h2>♥ Customer Reviews</h2>
+<div class="grid">
+<div class="card tilt rev" style="--c:var(--gold)">
+<div class="av" style="background:var(--gold);color:#fff">PS</div>
+<div class="st" style="color:var(--gold)">★★★★★</div>
+<p>"Bahut hi shaandaar aur relaxing experience tha. Deep tissue massage se kaafi aaram mila."</p>
+<div class="who">— Priyanshu Sharma</div>
+</div>
+<div class="card tilt rev" style="--c:var(--gold)">
+<div class="av" style="background:var(--gold);color:#fff">RV</div>
+<div class="st" style="color:var(--gold)">★★★★★</div>
+<p>"Mahol bilkul shant, saaf aur soothing hai. Aromatherapy session waqai kamaal ka tha."</p>
+<div class="who">— Rahul Verma</div>
+</div>
+<div class="card tilt rev" style="--c:var(--gold)">
+<div class="av" style="background:var(--gold);color:#fff">AG</div>
+<div class="st" style="color:var(--gold)">★★★★★</div>
+<p>"Staff bahut polite aur professional hai. Head &amp; foot massage se poori thakan mit gayi."</p>
+<div class="who">— Akashay Gupta</div>
+</div>
+<div class="card tilt rev" style="--c:var(--gold)">
+<div class="av" style="background:var(--gold);color:#fff">VR</div>
+<div class="st" style="color:var(--gold)">★★★★☆</div>
+<p>"Weekend par peaceful break ke liye best jagah hai. Zaroor dobara aayenge."</p>
+<div class="who">— Vikram Rathore</div>
+</div>
+</div>
+</section>
+<section class="center">
+<h2>Opening Hours</h2>
+<p style="color:var(--muted)">Open daily: 6:00 AM – 2:00 AM</p>
+<p><a class="btn" href="https://t.me/Priyanshionly">Contact Now</a></p>
+</section>
+
+<footer>© Priyanshi Spa. All rights reserved.</footer>
+</div>
+<script>
+(function(){
+var box=document.getElementById('petals'),sym=['♥','✿','♡','❀'];
+for(var i=0;i<18;i++){var e=document.createElement('i');e.textContent=sym[i%4];
+e.style.left=Math.random()*100+'%';e.style.fontSize=(12+Math.random()*18)+'px';
+e.style.animationDuration=(9+Math.random()*10)+'s';e.style.animationDelay=(-Math.random()*15)+'s';box.appendChild(e);}
+document.querySelectorAll('.tilt').forEach(function(c){
+function mv(x,y){var r=c.getBoundingClientRect(),px=(x-r.left)/r.width-.5,py=(y-r.top)/r.height-.5;
+c.style.transform='rotateX('+(-py*14)+'deg) rotateY('+(px*14)+'deg) scale(1.02)';}
+c.addEventListener('pointermove',function(e){mv(e.clientX,e.clientY)});
+c.addEventListener('pointerleave',function(){c.style.transform=''});
+c.addEventListener('pointerup',function(){c.style.transform=''});
+});
+})();
+</script>
+</body>
+</html>
