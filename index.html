@@ -8,7 +8,7 @@
     :root{--bg1:#fff1f3;--bg2:#ffd9e2;--card:rgba(255,255,255,.72);--text:#46202b;--muted:#8a5563;--accent:#c2395b;--gold:#b8892f;--accent-text:#fff;--line:rgba(194,57,91,.25);--glow:rgba(194,57,91,.35);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
     @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2a0a18;--bg2:#12040b;--card:rgba(60,18,36,.62);--text:#ffe9ee;--muted:#e0aebb;--accent:#ff5c85;--gold:#f3c969;--accent-text:#2a0a18;--line:rgba(255,120,150,.3);--glow:rgba(255,92,133,.45)}}
     :root[data-theme="dark"]{--bg1:#2a0a18;--bg2:#12040b;--card:rgba(60,18,36,.62);--text:#ffe9ee;--muted:#e0aebb;--accent:#ff5c85;--gold:#f3c969;--accent-text:#2a0a18;--line:rgba(255,120,150,.3);--glow:rgba(255,92,133,.45)}
-    html{scroll-padding-top:env(safe-area-inset-top,0px)}
+    html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
     *{box-sizing:border-box}
     body{margin:0;min-height:100vh;color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;background:radial-gradient(ellipse at 50% 0%,var(--bg1),var(--bg2) 75%) fixed;overflow-x:hidden}
     #petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
@@ -21,8 +21,12 @@
     .eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:var(--gold);font-weight:700;margin-top:14px}
     h1{font-family:Georgia,"Times New Roman",serif;font-size:2.8rem;margin:8px 0;line-height:1.1;color:var(--text);text-shadow:0 2px 0 var(--line),0 0 30px var(--glow)}
     .sub{color:var(--muted);max-width:480px;margin:0 auto 26px}
-    .btn{display:inline-block;background:linear-gradient(145deg,var(--accent),#ff8fab);color:var(--accent-text);padding:15px 34px;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 6px 0 rgba(0,0,0,.25),0 14px 30px var(--glow);transition:transform .12s,box-shadow .12s}
+    .btn{display:inline-block;background:linear-gradient(145deg,var(--accent),#ff8fab);color:var(--accent-text);padding:15px 28px;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 6px 0 rgba(0,0,0,.25),0 14px 30px var(--glow);transition:transform .12s,box-shadow .12s}
     .btn:active{transform:translateY(5px);box-shadow:0 1px 0 rgba(0,0,0,.25),0 4px 10px var(--glow)}
+    .cta-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;margin-top:8px}
+    .btn-icon{display:inline-flex;align-items:center;gap:8px}
+    .btn-tg{background:linear-gradient(145deg,#2AABEE,#1D8EC9);color:#fff;box-shadow:0 6px 0 rgba(0,0,0,.25),0 14px 30px rgba(38,165,228,.35)}
+    .btn-wa{background:linear-gradient(145deg,#25D366,#19A84E);color:#fff;box-shadow:0 6px 0 rgba(0,0,0,.25),0 14px 30px rgba(37,211,102,.35)}
     section{padding:26px 0}
     h2{font-family:Georgia,serif;font-size:1.6rem;margin:0 0 18px;text-align:center;color:var(--gold)}
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;perspective:900px}
@@ -52,8 +56,18 @@
       <div class="heart">♥</div>
       <div class="eyebrow">♡ Candlelight · Rose · Calm ♡</div>
       <h1>Priyanshi Spa</h1>
-    <p class="sub">Soft lights, rose aroma aur soothing music. Apne aap ko ek peaceful aur relaxing break do.</p>
-      <a class="btn" href="https://t.me/Priyanshionly?text=I%20want%20massage%20service">Contact Now</a>
+      <p class="sub">Soft lights, rose aroma aur soothing music. Apne aap ko ek peaceful aur relaxing break do.</p>
+      <div class="cta-row">
+        <a class="btn btn-icon btn-tg" href="https://t.me/Priyanshionly?text=I%20Want%20To%20Book%20Service." target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+          <span>Telegram</span>
+        </a>
+        <a class="btn btn-icon btn-wa" href="https://wa.me/919462166752?text=I%20Want%20To%20Book%20Service." target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.04 0C5.45 0 .1 5.35.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.76 1.47h.01c6.59 0 11.94-5.35 11.94-11.94 0-3.19-1.24-6.19-3.47-8.4zm-8.48 18.33h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.88 9.88 0 0 1-1.52-5.26C2.78 6.48 6.94 2.32 12.05 2.32c2.47 0 4.8.96 6.55 2.71a9.22 9.22 0 0 1 2.71 6.55c0 5.11-4.16 9.23-9.27 9.23zm5.08-6.92c-.28-.14-1.65-.81-1.9-.91-.26-.1-.45-.14-.64.14-.19.28-.73.91-.9 1.1-.17.19-.34.21-.62.07-.28-.14-1.18-.43-2.25-1.39-.83-.74-1.39-1.66-1.55-1.94-.17-.28-.02-.43.12-.57.12-.12.28-.31.42-.47.14-.16.19-.28.28-.47.09-.19.05-.36-.02-.5-.07-.14-.64-1.54-.88-2.11-.23-.55-.47-.48-.64-.49h-.55c-.19 0-.5.07-.76.36-.26.28-1 .98-1 2.4s1.02 2.8 1.16 2.99c.14.19 2.01 3.07 4.87 4.3.68.29 1.21.47 1.62.6.68.22 1.3.19 1.79.11.55-.08 1.65-.67 1.88-1.32.23-.65.23-1.21.16-1.32-.07-.12-.26-.19-.54-.33z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+        <a class="btn" href="#callback-section">Direct Msg Here</a>
+      </div>
     </header>
     <section>
       <h2>✿ Our Massages</h2>
@@ -64,17 +78,18 @@
         <div class="card tilt"><h3>Head &amp; Foot</h3><p>Quick stress relief for tired heads and feet.</p></div>
         <div class="card tilt"><h3>Full Body Massage</h3><p>Complete head-to-toe relaxation to refresh body and mind.</p></div>
       </div>
-  <section>
-<h2>Session Pricing</h2>
-<div class="card tilt">
-<div class="price"><span>1 Hour</span><b>₹1,999</b></div>
-<div class="price"><span>2 Hours</span><b>₹2,999</b></div>
-<div class="price"><span>3 Hours</span><b>₹3,599</b></div>
-<div class="price"><span>Full Day</span><b>₹5,999</b></div>
-<div class="price" style="border:none"><span>Full Night</span><b>₹6,499</b></div>
-</div>
-<p class="note">Advance booking amount: ₹199 (final bill me adjust hoga).</p>
-</section>
+    </section>
+    <section>
+      <h2>Session Pricing</h2>
+      <div class="card tilt">
+        <div class="price"><span>1 Hour</span><b>₹1,999</b></div>
+        <div class="price"><span>2 Hours</span><b>₹2,999</b></div>
+        <div class="price"><span>3 Hours</span><b>₹3,599</b></div>
+        <div class="price"><span>Full Day</span><b>₹5,999</b></div>
+        <div class="price" style="border:none"><span>Full Night</span><b>₹6,499</b></div>
+      </div>
+      <p class="note">Advance booking amount: ₹199 (final bill me adjust hoga).</p>
+    </section>
     <section>
       <h2>Why Choose Us</h2>
       <div class="grid">
@@ -115,26 +130,25 @@
     <section class="center">
       <h2>Opening Hours</h2>
       <p style="color:var(--muted)">Open daily: 6:00 AM – 2:00 AM</p>
-      <p><a class="btn" href="https://t.me/Priyanshionly?text=I%20want%20massage%20service">Contact Now</a></p>
     </section>
-      <section id="callback-section">
-  <h2>Direct Message</h2>
-  <p style="text-align:center;color:var(--gold);font-weight:700;margin:0 0 14px">
-   Your All Information Are Encrypted With Us.
-  </p>
-  <div class="card tilt">
-    <form id="spaLeadForm" style="display:flex;flex-direction:column;gap:12px">
-      <input type="text" id="leadContact" placeholder="Enter Your Contect Details" required
-        style="padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.85);color:#2a1018;font-size:1rem">
-      <textarea id="leadMessage" rows="3" placeholder="Type Your Custom Message" required
-        style="padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.85);color:#2a1018;font-size:1rem;resize:vertical"></textarea>
-      <button type="submit" class="btn" style="border:none;cursor:pointer;width:100%">
-        Send Message
-      </button>
-      <p id="leadStatus" class="note" style="margin-top:4px"></p>
-    </form>
-  </div>
-</section>
+    <section id="callback-section">
+      <h2>Direct Message</h2>
+      <p style="text-align:center;color:var(--gold);font-weight:700;margin:0 0 14px">
+        Your All Information Are Encrypted With Us.
+      </p>
+      <div class="card tilt">
+        <form id="spaLeadForm" style="display:flex;flex-direction:column;gap:12px">
+          <input type="text" id="leadContact" placeholder="Enter Your Contact Details" required
+            style="padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.85);color:#2a1018;font-size:1rem">
+          <textarea id="leadMessage" rows="3" placeholder="Type Your Custom Message" required
+            style="padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.85);color:#2a1018;font-size:1rem;resize:vertical"></textarea>
+          <button type="submit" class="btn" style="border:none;cursor:pointer;width:100%">
+            Send Message
+          </button>
+          <p id="leadStatus" class="note" style="margin-top:4px"></p>
+        </form>
+      </div>
+    </section>
     <footer>© Priyanshi Spa. All rights reserved.</footer>
   </div>
   <script>
@@ -148,43 +162,43 @@
     c.addEventListener('pointerleave',function(){c.style.transform=''});
     c.addEventListener('pointerup',function(){c.style.transform=''});});})();
   </script>
-<script>
-(function(){
-  var SUPABASE_URL = "https://avdkufpniufkyiqqweni.supabase.co";
-  var SUPABASE_KEY = "sb_publishable_oNMTnweWacGFh69_hyiOfA_jX8mvDNY";
-  var form = document.getElementById("spaLeadForm");
-  var statusEl = document.getElementById("leadStatus");
-  if(!form) return;
+  <script>
+  (function(){
+    var SUPABASE_URL = "https://avdkufpniufkyiqqweni.supabase.co";
+    var SUPABASE_KEY = "sb_publishable_oNMTnweWacGFh69_hyiOfA_jX8mvDNY";
+    var form = document.getElementById("spaLeadForm");
+    var statusEl = document.getElementById("leadStatus");
+    if(!form) return;
 
-  form.addEventListener("submit", async function(e){
-    e.preventDefault();
-    statusEl.textContent = "Bheja ja raha hai...";
-    var payload = {
-      contact: document.getElementById("leadContact").value.trim(),
-      message: document.getElementById("leadMessage").value.trim()
-    };
+    form.addEventListener("submit", async function(e){
+      e.preventDefault();
+      statusEl.textContent = "Bheja ja raha hai...";
+      var payload = {
+        contact: document.getElementById("leadContact").value.trim(),
+        message: document.getElementById("leadMessage").value.trim()
+      };
 
-    try {
-      var res = await fetch(SUPABASE_URL + "/rest/v1/callback_requests", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "apikey": SUPABASE_KEY,
-          "Prefer": "return=minimal"
-        },
-        body: JSON.stringify(payload)
-      });
-      if(!res.ok){
-        var errText = await res.text();
-        throw new Error(res.status + " - " + errText);
+      try {
+        var res = await fetch(SUPABASE_URL + "/rest/v1/callback_requests", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "apikey": SUPABASE_KEY,
+            "Prefer": "return=minimal"
+          },
+          body: JSON.stringify(payload)
+        });
+        if(!res.ok){
+          var errText = await res.text();
+          throw new Error(res.status + " - " + errText);
+        }
+        form.reset();
+        statusEl.textContent = "Your details have been submitted. We will contact you shortly.";
+      } catch(err) {
+        statusEl.textContent = "Error: " + err.message;
       }
-      form.reset();
-      statusEl.textContent = "Your details have been submitted. We will contact you shortly.";
-    } catch(err) {
-      statusEl.textContent = "Error: " + err.message;
-    }
-  });
-})();
-</script>
+    });
+  })();
+  </script>
 </body>
 </html>
