@@ -148,7 +148,7 @@
     c.addEventListener('pointerleave',function(){c.style.transform=''});
     c.addEventListener('pointerup',function(){c.style.transform=''});});})();
   </script>
- <script>
+<script>
 (function(){
   var SUPABASE_URL = "https://avdkufpniufkyiqqweni.supabase.co";
   var SUPABASE_KEY = "sb_publishable_oNMTnweWacGFh69_hyiOfA_jX8mvDNY";
@@ -179,9 +179,9 @@
         throw new Error(res.status + " - " + errText);
       }
       form.reset();
-      statusEl.textContent = Your Details Sumbited, We Will Contect You Shortly.";
+      statusEl.textContent = "Your details have been submitted. We will contact you shortly.";
     } catch(err) {
-      statusEl.textContent = "Error: " + Your Request Is Failed,Please Try Again;
+      statusEl.textContent = "Error: " + err.message;
     }
   });
 })();
