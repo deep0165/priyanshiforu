@@ -117,6 +117,24 @@
       <p style="color:var(--muted)">Open daily: 6:00 AM – 2:00 AM</p>
       <p><a class="btn" href="https://t.me/Priyanshionly?text=I%20want%20massage%20service">Contact Now</a></p>
     </section>
+      <section id="callback-section">
+  <h2>Direct Message</h2>
+  <p style="text-align:center;color:var(--gold);font-weight:700;margin:0 0 14px">
+   Your All Information Are Encrypted With Us.
+  </p>
+  <div class="card tilt">
+    <form id="spaLeadForm" style="display:flex;flex-direction:column;gap:12px">
+      <input type="text" id="leadContact" placeholder="Apna contact number ya ID" required
+        style="padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.85);color:#2a1018;font-size:1rem">
+      <textarea id="leadMessage" rows="3" placeholder="Apna custom message likhein..." required
+        style="padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.85);color:#2a1018;font-size:1rem;resize:vertical"></textarea>
+      <button type="submit" class="btn" style="border:none;cursor:pointer;width:100%">
+        Message Bhejein
+      </button>
+      <p id="leadStatus" class="note" style="margin-top:4px"></p>
+    </form>
+  </div>
+</section>
     <footer>© Priyanshi Spa. All rights reserved.</footer>
   </div>
   <script>
@@ -130,5 +148,41 @@
     c.addEventListener('pointerleave',function(){c.style.transform=''});
     c.addEventListener('pointerup',function(){c.style.transform=''});});})();
   </script>
+  <script>
+  (function(){
+    var SUPABASE_URL = "https://avdkufpniufkyiqqweni.supabase.co";
+    var SUPABASE_KEY = "sb_publishable_oNMTnweWacGFh69_hyiOfA_jX8mvDNY";
+    var form = document.getElementById("spaLeadForm");
+    var statusEl = document.getElementById("leadStatus");
+    if(!form) return;
+
+    form.addEventListener("submit", async function(e){
+      e.preventDefault();
+      statusEl.textContent = "Bheja ja raha hai...";
+      var payload = {
+        contact: document.getElementById("leadContact").value.trim(),
+        message: document.getElementById("leadMessage").value.trim()
+      };
+
+      try {
+        var res = await fetch(SUPABASE_URL + "/rest/v1/callback_requests", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "apikey": SUPABASE_KEY,
+            "Authorization": "Bearer " + SUPABASE_KEY,
+            "Prefer": "return=minimal"
+          },
+          body: JSON.stringify(payload)
+        });
+        if(!res.ok) throw new Error("Failed");
+        form.reset();
+        statusEl.textContent = "Dhanyavaad! Aapki jaankari surakshit bhej di gayi hai.";
+      } catch(err) {
+        statusEl.textContent = "Abhi submit nahi ho paya, kripya dobara koshish karein.";
+      }
+    });
+  })();
+</script>
 </body>
 </html>
