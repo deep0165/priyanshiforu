@@ -15,7 +15,8 @@
     #petals i{position:absolute;top:-40px;font-style:normal;color:var(--accent);opacity:.55;animation:fall linear infinite}
     @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
     .wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 20px}
-    header{text-align:center;padding:48px 0 36px;perspective:700px}
+    .area-banner{margin:16px auto 0;padding:8px 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--gold);font-weight:700;font-size:.88rem;letter-spacing:.04em;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.12);max-width:fit-content}
+    header{text-align:center;padding:32px 0 36px;perspective:700px}
     .heart{display:inline-block;font-size:5.5rem;line-height:1;color:var(--accent);animation:spin 7s linear infinite;transform-style:preserve-3d;text-shadow:1px 1px 0 #a82a49,2px 2px 0 #a82a49,3px 3px 0 #9a2441,4px 4px 0 #8c203a,5px 5px 0 #7e1c33,0 0 40px var(--glow)}
     @keyframes spin{from{transform:rotateY(0)}to{transform:rotateY(360deg)}}
     .eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:var(--gold);font-weight:700;margin-top:14px}
@@ -52,6 +53,7 @@
 <body>
   <div id="petals"></div>
   <div class="wrap">
+    <div class="area-banner">Priyanshi Spa Now In Your Area.</div>
     <header>
       <div class="heart">♥</div>
       <div class="eyebrow">♡ Candlelight · Rose · Calm ♡</div>
